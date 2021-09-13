@@ -1,4 +1,23 @@
-***
+***********************************************************************************************************
+
+09.13.2021
+
+Chris - planning on trailheads for VF, last weeks material, been studying for exams
+
+Matthew - studying, reviewing for QC
+
+Cam - studying, reviewing for QC; working on cloud experience later today; packaging the project
+
+Veselin - studying, reviewing for QC
+
+Ethan - catching up over the weekend; plan to grind out some of the project this evening
+
+Ty - studying, working on review sheet, preparing for QC
+
+Colin - studying, reviewing for QC; meeting later today
+
+***********************************************************************************************************
+
 09.10.2021
 
 Chris - working on exercises; ready to present
