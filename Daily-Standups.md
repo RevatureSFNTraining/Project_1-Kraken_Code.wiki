@@ -1,4 +1,20 @@
-***********************************************************************************************************
+***
+
+09.14.2021
+
+Chris - Finished trailhead for Visualforce and is looking into trailheads for SLDS to further understanding. Will start implementation soon.
+
+Tyler - Has been studying to prepare for QC
+
+Camron - Studied for QC, rough start on experience cloud page. Plans to work more on understanding how to do it.
+
+Colin - Studied for QC and was able to get a potions page initially setup and was able to get potions passed from potions page to cart page.
+
+Ethan - Studied for QC and worked a little on Visualforce page. Has decent start on implementation. Plans to continue today
+
+Matthew - Studied for QC and worked a little on Visualforce page
+
+***
 
 09.13.2021
 
@@ -16,7 +32,7 @@ Ty - studying, working on review sheet, preparing for QC
 
 Colin - studying, reviewing for QC; meeting later today
 
-***********************************************************************************************************
+***
 
 09.10.2021
 
