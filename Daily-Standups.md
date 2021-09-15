@@ -1,3 +1,17 @@
+09.15.2021
+Cam - has been working on VF page, working on getting records on the page, problems with governor limits
+
+Ty - working on VF page, querying the correct way
+
+Matthew - working on VF page
+
+Colin - finishing up VF page
+
+Ethan - most of page done, some of testing done, needs to write a test class
+
+Chris - working on page, has the skeleton of the page, implementing functionality today
+
+we miss Veselin
 ***
 
 09.14.2021
