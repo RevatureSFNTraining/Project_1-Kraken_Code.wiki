@@ -1,4 +1,20 @@
+09.17.2021
+
+Ethan - In good shape for being done. Can help out or add small neat functionality.
+
+Camron - Completed pages, ran into issue with input field style, will aim to complete testing today
+
+Tyler - Working on testing, will continue today and aim to complete
+
+Chris - Finished functionality of FAQ page, gonna work on styling for page then will start on testing.
+
+Matthew - Still working on Visualforce today, will finish today and test tomorrow
+
+Colin - Finished with project, has pages, controllers, and testing done
+
+***
 9.16.2021
+
 Camron - Working on style a little. Implementing cards.
 
 Tyler - Figured out query for reviews. Trying to focus on saving styling for later.
@@ -13,6 +29,7 @@ Chris - Working on FAQ page. Will review content to help with page.
 
 ***
 09.15.2021
+
 Cam - has been working on VF page, working on getting records on the page, problems with governor limits
 
 Ty - working on VF page, querying the correct way
