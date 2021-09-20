@@ -1,3 +1,19 @@
+09.20.2021
+
+Ethan - Worked on review sheet, edited header for VisualForce page with Tyler
+
+Tyler - Did work on the review sheet, studying
+
+Colin - Did work on styling and studied
+
+Chris - Working on testing VisualForce page and studying
+
+Mathew - Studying and finishing Visualforce page
+
+Camron - Worked on review sheet, finished up testing, but will look over new VF page stuff for final revisions
+
+***
+
 09.17.2021
 
 Ethan - In good shape for being done. Can help out or add small neat functionality.
