@@ -1,6 +1,16 @@
 09.21.2021
 
+Ethan - Finished with project. Figured out how to push data to new org.
 
+Tyler - Studied for QC. Finish with project.
+
+Chris - Finsihing testing. Studied for QC.
+
+Matthew - Finishing styling. Studed for QC. Working on tests.
+
+Camron - Finished with project. Studied for QC.
+
+Colin - Finished with project. Studied for QC.
 
 
 ***
@@ -16,7 +26,7 @@ Colin - Did work on styling and studied
 
 Chris - Working on testing VisualForce page and studying
 
-Mathew - Studying and finishing Visualforce page
+Matthew - Studying and finishing Visualforce page
 
 Camron - Worked on review sheet, finished up testing, but will look over new VF page stuff for final revisions
 
