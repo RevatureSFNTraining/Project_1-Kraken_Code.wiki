@@ -1,3 +1,19 @@
+09.22.2021
+
+Ethan - Studying for adm1; Practicing presentation
+
+Tyler - Studying for adm1; finishing touches on project.
+
+Chris - Studying for adm1; trailheads
+
+Matthew - Practice for adm1; final touches on page
+
+Camron - Final touches on visualforce page; adm1 cert prep
+
+Colin - Trailheads; practicing presentation
+
+
+***
 09.21.2021
 
 Ethan - Finished with project. Figured out how to push data to new org.
